@@ -145113,8 +145113,17 @@ components:
                   type: integer
                   description: ID of the status to assign to the work item. The namespace
                     determines whether this resolves to a custom status or a system-defined
-                    status, as the two are mutually exclusive per namespace.
+                    status, as the two are mutually exclusive per namespace. Cannot
+                    be used with `name`. A status in a closed category creates the
+                    work item as closed.
                   nullable: true
+                name:
+                  type: string
+                  description: Name of the status to assign to the work item. Resolved
+                    case-insensitively against the work item's status lifecycle. Cannot
+                    be used with `status_id`. A status in a closed category creates
+                    the work item as closed. Introduced in GitLab 19.8.
+                  minLength: 1
               nullable: true
             agent_plan:
               type: object
@@ -145375,8 +145384,17 @@ components:
                   type: integer
                   description: ID of the status to assign to the work item. The namespace
                     determines whether this resolves to a custom status or a system-defined
-                    status, as the two are mutually exclusive per namespace.
+                    status, as the two are mutually exclusive per namespace. Cannot
+                    be used with `name`. A status in a closed category creates the
+                    work item as closed.
                   nullable: true
+                name:
+                  type: string
+                  description: Name of the status to assign to the work item. Resolved
+                    case-insensitively against the work item's status lifecycle. Cannot
+                    be used with `status_id`. A status in a closed category creates
+                    the work item as closed. Introduced in GitLab 19.8.
+                  minLength: 1
               nullable: true
             agent_plan:
               type: object
@@ -145637,8 +145655,17 @@ components:
                   type: integer
                   description: ID of the status to assign to the work item. The namespace
                     determines whether this resolves to a custom status or a system-defined
-                    status, as the two are mutually exclusive per namespace.
+                    status, as the two are mutually exclusive per namespace. Cannot
+                    be used with `name`. A status in a closed category creates the
+                    work item as closed.
                   nullable: true
+                name:
+                  type: string
+                  description: Name of the status to assign to the work item. Resolved
+                    case-insensitively against the work item's status lifecycle. Cannot
+                    be used with `status_id`. A status in a closed category creates
+                    the work item as closed. Introduced in GitLab 19.8.
+                  minLength: 1
               nullable: true
             agent_plan:
               type: object
